@@ -1,3 +1,4 @@
+
 {
   "extends": [
     "stylelint-config-standard-scss"
@@ -21,6 +22,14 @@
       ],
       {
         "message": "@import está obsoleto en Sass: usa @use y @forward"
+      }
+    ],
+    "media-feature-name-disallowed-list": [
+      [
+        "max-width"
+      ],
+      {
+        "message": "Mobile-First: usa el mixin desde() y nunca max-width"
       }
     ],
     "number-max-precision": 5,

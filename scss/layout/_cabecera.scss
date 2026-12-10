@@ -35,10 +35,20 @@
     text-decoration: none;
   }
 
+  .menu {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    z-index: 20;
+    padding: var(--espacio-2xs);
+    background-color: var(--color-superficie);
+    border-top: 1px solid var(--color-borde);
+  }
+
   .menu__lista {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--espacio-xs);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--espacio-2xs);
     margin: 0;
     padding: 0;
     list-style: none;
@@ -48,7 +58,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding-inline: var(--espacio-xs);
+    inline-size: 100%;
+    padding-inline: var(--espacio-2xs);
     text-decoration: none;
 
     @include objetivo-tactil;
@@ -58,5 +69,25 @@
     font-weight: 700;
     text-decoration: underline;
     text-decoration-thickness: 2px;
+  }
+
+  @include desde("md") {
+    .menu {
+      position: static;
+      padding: 0;
+      background-color: transparent;
+      border-top: 0;
+    }
+
+    .menu__lista {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--espacio-xs);
+    }
+
+    .menu__enlace {
+      inline-size: auto;
+      padding-inline: var(--espacio-xs);
+    }
   }
 }

@@ -6,6 +6,12 @@
     grid-template-rows: auto 1fr auto; /* define tres filas: cabecera, contenido y pie */
     min-block-size: 100dvh;
 
-    --altura-menu: calc(2.75rem + var(--espacio-2xs) + var(--espacio-2xs));/* guarda el espacio reservado para la barra movil */
+    --altura-menu: calc(2.75rem + var(--espacio-2xs) + var(--espacio-2xs) + 1px);/* guarda el espacio reservado para la barra movil */
+
+    padding-block-end: var(--altura-menu);
+
+    @include desde("md") {
+      padding-block-end: 0;
+    }
   }
 }

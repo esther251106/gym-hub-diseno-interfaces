@@ -203,10 +203,10 @@
 }
 @layer layout {
   .contenedor {
-    inline-size: min(100% - 2 * var(--espacio-s), 75rem);
+    inline-size: min(100% - 2 * var(--espacio-m), 75rem);
     margin-inline: auto;
   }
-  @media (min-width: 64em) {
+  @media (min-width: 48em) {
     .contenedor {
       inline-size: min(100% - 2 * var(--espacio-xl), 75rem);
     }

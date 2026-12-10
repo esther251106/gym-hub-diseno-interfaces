@@ -60,3 +60,14 @@ Un commit al final de cada sesión: `S01: tokens de color del caso 07`.
 ## Comprobación  360 X 740
 
 No se detectó desplazamiento horizontal en las páginas revisadas.
+
+## Fase 3 · Mediciones del main
+
+Se midió el porcentaje del viewport ocupado por el rectángulo del elemento `<main>`. Las capturas están guardadas en `docs/medidas/`.
+
+| Página | 390 × 844 | 768 × 1024 | 1440 × 900 |
+| --- | ---: | ---: | ---: |
+| Listado (`index.html`) | 84,7 % | 71,1 % | 76,3 % |
+| Formulario (`crear-rutina.html`) | 84,7 % | 82,6 % | 78,1 % |
+
+**Nota:** La barra de navegación inferior es fija y queda fuera del `<main>`. En móvil, `padding-block-end: var(--altura-menu)` reserva espacio para que la barra no tape el contenido. El porcentaje mide el rectángulo del `<main>` y no resta el área ocupada por la barra.

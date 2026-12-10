@@ -3,12 +3,8 @@
 @use "../abstracts/mixins" as *;
 
 @layer components {
-  .crear-rutina {
-    padding-block: map.get($espacios, "2xl");
-  }
-
   .crear-rutina__cabecera {
-    margin-bottom: map.get($espacios, "2xl");
+    margin-bottom: 0;
   }
 
   .formulario-rutina {

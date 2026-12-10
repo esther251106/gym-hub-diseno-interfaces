@@ -1,0 +1,35 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+@layer layout {
+  .crear-rutina {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: map.get($espacios, "xl");
+    padding-block: map.get($espacios, "2xl");
+  }
+
+  .crear-rutina__cabecera {
+    grid-column: 1 / -1;
+  }
+
+  @include desde("lg") {
+    .crear-rutina {
+      grid-template-columns: minmax(0, 2fr) minmax(15rem, 1fr);
+    }
+
+    .crear-rutina__formulario {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    .crear-rutina__resumen {
+      grid-column: 2;
+      grid-row: 2;
+      position: sticky;
+      inset-block-start: var(--espacio-s);
+      align-self: start;
+    }
+  }
+}

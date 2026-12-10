@@ -2,185 +2,192 @@
 <html lang="es">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Crear rutina · GYM HUB</title>
-    <link rel="stylesheet" href="css/estilos.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear rutina · GYM HUB</title>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body class="pagina">
 
-    <a class="salto" href="#contenido">Saltar al contenido</a>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
 
-    <header class="cabecera">
-        <div class="cabecera__interior contenedor">
+  <header class="cabecera">
+    <div class="cabecera__interior contenedor">
 
-            <a class="cabecera__marca" href="index.html">GYM HUB</a>
+      <a class="cabecera__marca" href="index.html">GYM HUB</a>
 
-            <nav class="menu" aria-label="Principal">
-                <ul class="menu__lista">
-                    <li>
-                        <a class="menu__enlace" href="index.html">Rutinas</a>
-                    </li>
-                    <li>
-                        <a class="menu__enlace" href="mis-rutinas.html">Mis rutinas</a>
-                    </li>
-                    <li>
-                        <a class="menu__enlace" href="normas.html">Normas</a>
-                    </li>
-                </ul>
-            </nav>
+      <nav class="menu" aria-label="Principal">
+        <ul class="menu__lista">
+          <li>
+            <a class="menu__enlace" href="index.html">Rutinas</a>
+          </li>
+          <li>
+            <a class="menu__enlace" href="mis-rutinas.html">Mis rutinas</a>
+          </li>
+          <li>
+            <a class="menu__enlace" href="normas.html">Normas</a>
+          </li>
+        </ul>
+      </nav>
 
-        </div>
+    </div>
+  </header>
+
+
+  <main id="contenido" class="contenedor crear-rutina">
+    <header class="crear-rutina__cabecera">
+      <div>
+        <p class="mis-rutinas__etiqueta">PERSONALIZA TU ENTRENAMIENTO</p>
+        <h1 class="crear-rutina__titulo">Crear rutina</h1>
+        <p class="mis-rutinas__descripcion">Diseña tu entrenamiento y organiza los ejercicios que quieres realizar.</p>
+      </div>
     </header>
 
+    <aside class="crear-rutina__resumen" aria-labelledby="titulo-resumen">
+      <h2 id="titulo-resumen">Resumen de tu rutina</h2>
+      <p>Antes de guardar, revisa que hayas completado:</p>
+      <ul>
+        <li>Nombre de la rutina</li>
+        <li>Descripción</li>
+        <li>Nivel de entrenamiento</li>
+      </ul>
+    </aside>
 
-    <main id="contenido" class="contenedor">
-        <section class="crear-rutina">
-            <header class="crear-rutina__cabecera">
-                <div>
-                    <p class="mis-rutinas__etiqueta">PERSONALIZA TU ENTRENAMIENTO</p>
-                    <h1>Crear rutina</h1>
-                    <p class="mis-rutinas__descripcion">
-                        Diseña tu entrenamiento y organiza los ejercicios que quieres realizar.
-                    </p>
-                </div>
-            </header>
+    <form class="formulario-rutina crear-rutina__formulario" action="rutina-creada.html" method="get">
 
-            <form class="formulario-rutina" action="rutina-creada.html" method="get">
-
-                <section class="formulario-rutina__seccion">
-                    <div class="formulario-rutina__titulo">
-                        <span class="tarjeta-rutina__icono">01</span>
-                        <div>
-                            <h2>Información de la rutina</h2>
-                            <p>Cuéntanos cómo será tu entrenamiento.</p>
-                        </div>
-                    </div>
-
-                    <div class="formulario-rutina__campos">
-                        <div class="campo-rutina">
-                            <label for="nombre-rutina">Nombre de la rutina</label>
-                            <input type="text" id="nombre-rutina" name="nombre-rutina"
-                                placeholder="Ej. Piernas y glúteos" required>
-                        </div>
-
-                        <div class="campo-rutina">
-                            <label for="descripcion">Descripción</label>
-                            <textarea id="descripcion" name="descripcion" rows="4"
-                                placeholder="Describe los objetivos de tu entrenamiento..."></textarea>
-                        </div>
-
-                        <div class="campo-rutina">
-                            <label for="nivel">Nivel de entrenamiento</label>
-                            <select id="nivel" name="nivel" required>
-                                <option value="">Selecciona un nivel</option>
-                                <option value="principiante">Principiante</option>
-                                <option value="intermedio">Intermedio</option>
-                                <option value="avanzado">Avanzado</option>
-                            </select>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="formulario-rutina__seccion selector-ejercicios">
-                    <div class="formulario-rutina__titulo">
-                        <span class="tarjeta-rutina__icono">02</span>
-                        <div>
-                            <h2>Elige tus ejercicios</h2>
-                            <p>Selecciona los ejercicios que formarán parte de tu rutina.</p>
-                        </div>
-                    </div>
-
-                    <div class="selector-ejercicios__grupos">
-                        <fieldset class="grupo-muscular">
-                            <legend>Piernas y glúteos</legend>
-                            <label class="ejercicio-opcion" for="sentadilla">
-                                <input type="checkbox" id="sentadilla" name="ejercicios" value="sentadilla">
-                                <span>Sentadilla</span>
-                            </label>
-                            <label class="ejercicio-opcion" for="peso-muerto">
-                                <input type="checkbox" id="peso-muerto" name="ejercicios" value="peso-muerto">
-                                <span>Peso muerto</span>
-                            </label>
-                        </fieldset>
-
-                        <fieldset class="grupo-muscular">
-                            <legend>Pecho</legend>
-                            <label class="ejercicio-opcion" for="press-banca">
-                                <input type="checkbox" id="press-banca" name="ejercicios" value="press-banca">
-                                <span>Press de banca</span>
-                            </label>
-                            <label class="ejercicio-opcion" for="flexiones">
-                                <input type="checkbox" id="flexiones" name="ejercicios" value="flexiones">
-                                <span>Flexiones</span>
-                            </label>
-                        </fieldset>
-
-                        <fieldset class="grupo-muscular">
-                            <legend>Espalda</legend>
-                            <label class="ejercicio-opcion" for="remo">
-                                <input type="checkbox" id="remo" name="ejercicios" value="remo">
-                                <span>Remo con mancuerna</span>
-                            </label>
-                            <label class="ejercicio-opcion" for="jalon">
-                                <input type="checkbox" id="jalon" name="ejercicios" value="jalon">
-                                <span>Jalón al pecho</span>
-                            </label>
-                        </fieldset>
-
-                        <fieldset class="grupo-muscular">
-                            <legend>Hombros</legend>
-                            <label class="ejercicio-opcion" for="press-militar">
-                                <input type="checkbox" id="press-militar" name="ejercicios" value="press-militar">
-                                <span>Press militar</span>
-                            </label>
-                            <label class="ejercicio-opcion" for="elevaciones">
-                                <input type="checkbox" id="elevaciones" name="ejercicios" value="elevaciones">
-                                <span>Elevaciones laterales</span>
-                            </label>
-                        </fieldset>
-                    </div>
-                </section>
-
-                <div class="formulario-rutina__acciones">
-                    <a href="index.html">Cancelar</a>
-                    <button class="boton boton--principal" type="submit">Guardar rutina</button>
-                </div>
-            </form>
-        </section>
-    </main>
-
-
-    <footer class="pie">
-        <div class="pie__interior contenedor">
-
-            <address class="pie__datos">
-                GYM HUB · CIF H-0000000_<br>
-                Aplicación web (domicilio ficticio)<br>
-                <a href="mailto:gymhub@gmail.com">gymhub@gmail.com</a>
-            </address>
-
-            <nav aria-label="Legal">
-                <ul class="pie__enlaces">
-                    <li>
-                        <a href="aviso-legal.html">Aviso legal</a>
-                    </li>
-                    <li>
-                        <a href="privacidad.html">Privacidad</a>
-                    </li>
-                    <li>
-                        <a href="normas.html">Normas de uso</a>
-                    </li>
-                </ul>
-            </nav>
-
-            <p class="pie__nota">
-                <small>Proyecto académico ficticio · DIW 0615 · 2.º DAW</small>
-            </p>
-
+      <section class="formulario-rutina__seccion">
+        <div class="formulario-rutina__titulo">
+          <span class="tarjeta-rutina__icono">01</span>
+          <div>
+            <h2>Información de la rutina</h2>
+            <p>Cuéntanos cómo será tu entrenamiento.</p>
+          </div>
         </div>
-    </footer>
+
+        <div class="formulario-rutina__campos">
+          <div class="campo-rutina">
+            <label for="nombre-rutina">Nombre de la rutina</label>
+            <input type="text" id="nombre-rutina" name="nombre-rutina" placeholder="Ej. Piernas y glúteos" required>
+          </div>
+
+          <div class="campo-rutina">
+            <label for="descripcion">Descripción</label>
+            <textarea id="descripcion" name="descripcion" rows="4"
+              placeholder="Describe los objetivos de tu entrenamiento..."></textarea>
+          </div>
+
+          <div class="campo-rutina">
+            <label for="nivel">Nivel de entrenamiento</label>
+            <select id="nivel" name="nivel" required>
+              <option value="">Selecciona un nivel</option>
+              <option value="principiante">Principiante</option>
+              <option value="intermedio">Intermedio</option>
+              <option value="avanzado">Avanzado</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="formulario-rutina__seccion selector-ejercicios">
+        <div class="formulario-rutina__titulo">
+          <span class="tarjeta-rutina__icono">02</span>
+          <div>
+            <h2>Elige tus ejercicios</h2>
+            <p>Selecciona los ejercicios que formarán parte de tu rutina.</p>
+          </div>
+        </div>
+
+        <div class="selector-ejercicios__grupos">
+          <fieldset class="grupo-muscular">
+            <legend>Piernas y glúteos</legend>
+            <label class="ejercicio-opcion" for="sentadilla">
+              <input type="checkbox" id="sentadilla" name="ejercicios" value="sentadilla">
+              <span>Sentadilla</span>
+            </label>
+            <label class="ejercicio-opcion" for="peso-muerto">
+              <input type="checkbox" id="peso-muerto" name="ejercicios" value="peso-muerto">
+              <span>Peso muerto</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="grupo-muscular">
+            <legend>Pecho</legend>
+            <label class="ejercicio-opcion" for="press-banca">
+              <input type="checkbox" id="press-banca" name="ejercicios" value="press-banca">
+              <span>Press de banca</span>
+            </label>
+            <label class="ejercicio-opcion" for="flexiones">
+              <input type="checkbox" id="flexiones" name="ejercicios" value="flexiones">
+              <span>Flexiones</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="grupo-muscular">
+            <legend>Espalda</legend>
+            <label class="ejercicio-opcion" for="remo">
+              <input type="checkbox" id="remo" name="ejercicios" value="remo">
+              <span>Remo con mancuerna</span>
+            </label>
+            <label class="ejercicio-opcion" for="jalon">
+              <input type="checkbox" id="jalon" name="ejercicios" value="jalon">
+              <span>Jalón al pecho</span>
+            </label>
+          </fieldset>
+
+          <fieldset class="grupo-muscular">
+            <legend>Hombros</legend>
+            <label class="ejercicio-opcion" for="press-militar">
+              <input type="checkbox" id="press-militar" name="ejercicios" value="press-militar">
+              <span>Press militar</span>
+            </label>
+            <label class="ejercicio-opcion" for="elevaciones">
+              <input type="checkbox" id="elevaciones" name="ejercicios" value="elevaciones">
+              <span>Elevaciones laterales</span>
+            </label>
+          </fieldset>
+        </div>
+      </section>
+
+      <div class="formulario-rutina__acciones">
+        <a href="index.html">Cancelar</a>
+        <button class="boton boton--principal" type="submit">Guardar rutina</button>
+      </div>
+    </form>
+    </section>
+  </main>
+
+
+  <footer class="pie">
+    <div class="pie__interior contenedor">
+
+      <address class="pie__datos">
+        GYM HUB · CIF H-0000000_<br>
+        Aplicación web (domicilio ficticio)<br>
+        <a href="mailto:gymhub@gmail.com">gymhub@gmail.com</a>
+      </address>
+
+      <nav aria-label="Legal">
+        <ul class="pie__enlaces">
+          <li>
+            <a href="aviso-legal.html">Aviso legal</a>
+          </li>
+          <li>
+            <a href="privacidad.html">Privacidad</a>
+          </li>
+          <li>
+            <a href="normas.html">Normas de uso</a>
+          </li>
+        </ul>
+      </nav>
+
+      <p class="pie__nota">
+        <small>Proyecto académico ficticio · DIW 0615 · 2.º DAW</small>
+      </p>
+
+    </div>
+  </footer>
 
 </body>
+
 </html>

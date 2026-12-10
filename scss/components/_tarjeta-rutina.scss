@@ -40,12 +40,6 @@
     font-size: 0.9rem;
   }
 
-  .lista-rutinas__rejilla {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: map.get($espacios, "l");
-  }
-
   .tarjeta-rutina {
     display: flex;
     flex-direction: column;
@@ -150,10 +144,6 @@
       align-items: center;
       flex-direction: row;
       justify-content: space-between;
-    }
-
-    .lista-rutinas__rejilla {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .lista-rutinas__cabecera {

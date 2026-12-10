@@ -1,0 +1,12 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+@layer layout {
+  .lista-rutinas__rejilla {
+    display: grid;
+
+    /* min() evita que la columna supere el ancho disponible al ampliar el texto. */
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+    gap: map.get($espacios, "l");
+  }
+}

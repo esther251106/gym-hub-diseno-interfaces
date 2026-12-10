@@ -1,0 +1,48 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+@layer layout {
+  .documento-legal,
+  .lectura {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: map.get($espacios, "xl");
+  }
+
+  .documento-legal__cabecera,
+  .lectura__titulo {
+    grid-column: 1 / -1;
+  }
+
+  @include desde("lg") {
+    .documento-legal,
+    .lectura {
+      grid-template-columns: 16rem minmax(0, 1fr);
+    }
+
+    .lectura__indice {
+      grid-column: 1;
+      grid-row: 2;
+      position: sticky;
+      inset-block-start: var(--espacio-s);
+      align-self: start;
+    }
+
+    .lectura__cuerpo {
+      grid-column: 2;
+      grid-row: 2;
+    }
+
+    .documento-legal__volver {
+      grid-column: 2;
+    }
+  }
+
+  @include desde("xl") {
+    .documento-legal,
+    .lectura {
+      grid-template-columns: 18rem minmax(0, 1fr);
+    }
+  }
+}

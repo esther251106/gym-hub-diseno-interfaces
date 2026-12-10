@@ -1,5 +1,6 @@
 @use "sass:map";
 @use "../abstracts/tokens" as *;
+@use "../abstracts/mixins" as *;
 
 @layer components {
   .mis-rutinas {
@@ -8,8 +9,8 @@
 
   .mis-rutinas__cabecera {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: column;
     gap: map.get($espacios, "l");
     margin-bottom: map.get($espacios, "2xl");
   }
@@ -28,9 +29,9 @@
 
   .lista-rutinas__cabecera {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: map.get($espacios, "m");
+    align-items: flex-start;
+    flex-direction: column;
+    gap: map.get($espacios, "2xs");
     margin-bottom: map.get($espacios, "l");
   }
 
@@ -41,7 +42,7 @@
 
   .lista-rutinas__rejilla {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: map.get($espacios, "l");
   }
 
@@ -144,20 +145,22 @@
     margin-top: map.get($espacios, "xl");
   }
 
-  @media (max-width: 700px) {
+  @include desde("md") {
     .mis-rutinas__cabecera {
-      align-items: flex-start;
-      flex-direction: column;
+      align-items: center;
+      flex-direction: row;
+      justify-content: space-between;
     }
 
     .lista-rutinas__rejilla {
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .lista-rutinas__cabecera {
-      align-items: flex-start;
-      flex-direction: column;
-      gap: map.get($espacios, "2xs");
+      align-items: center;
+      flex-direction: row;
+      justify-content: space-between;
+      gap: map.get($espacios, "m");
     }
   }
 

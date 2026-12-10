@@ -1,10 +1,10 @@
-
 @use "sass:map";
 @use "../abstracts/tokens" as *;
+@use "../abstracts/mixins" as *;
 
 @layer components {
   .documento-legal {
-    max-width: 900px;
+    inline-size: min(100%, 56.25rem);
     margin-inline: auto;
     padding-block: map.get($espacios, "2xl");
   }
@@ -19,7 +19,7 @@
 
   .documento-legal__indice {
     margin-bottom: map.get($espacios, "xl");
-    padding: map.get($espacios, "l");
+    padding: map.get($espacios, "m");
     background: var(--color-superficie);
     border: 1px solid var(--color-borde);
     border-left: 4px solid var(--color-acento);
@@ -33,7 +33,7 @@
 
   .documento-legal__indice ol {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: map.get($espacios, "s") map.get($espacios, "l");
     padding-left: map.get($espacios, "l");
   }
@@ -48,13 +48,8 @@
     transition: color 180ms ease;
   }
 
-  .documento-legal__indice a:hover {
-    color: var(--color-acento);
-    text-decoration: underline;
-  }
-
   .documento-legal__contenido {
-    padding: map.get($espacios, "l");
+    padding: map.get($espacios, "m");
     background: var(--color-superficie);
     border: 1px solid var(--color-borde);
     border-radius: map.get($radios, "tarjeta");
@@ -67,11 +62,11 @@
     border-bottom: 1px solid var(--color-borde);
   }
 
-  .documento-legal__contenido section:first-child {
+  .documento-legal__contenido :where(section:first-child) {
     padding-top: 0;
   }
 
-  .documento-legal__contenido section:last-child {
+  .documento-legal__contenido :where(section:last-child) {
     padding-bottom: 0;
     border-bottom: 0;
   }
@@ -123,18 +118,23 @@
     text-decoration: none;
   }
 
-  .documento-legal__volver a:hover {
+  .documento-legal__indice :where(a:hover) {
+    color: var(--color-acento);
     text-decoration: underline;
   }
 
-  @media (max-width: 700px) {
+  .documento-legal__volver :where(a:hover) {
+    text-decoration: underline;
+  }
+
+  @include desde("md") {
     .documento-legal__indice,
     .documento-legal__contenido {
-      padding: map.get($espacios, "m");
+      padding: map.get($espacios, "l");
     }
 
     .documento-legal__indice ol {
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 

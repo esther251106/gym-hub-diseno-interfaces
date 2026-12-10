@@ -11,9 +11,9 @@
 
   .pie__interior {
     display: grid;
-    grid-template-columns: 1.2fr 1fr;
+    grid-template-columns: 1fr;
     align-items: start;
-    gap: var(--espacio-xl);
+    gap: var(--espacio-l);
   }
 
   .pie__datos {
@@ -40,19 +40,19 @@
     transition: color 180ms ease;
   }
 
-  .pie__datos a:hover {
+  .pie__datos :where(a:hover) {
     color: var(--color-acento);
   }
 
   .pie__interior nav {
-    justify-self: end;
+    justify-self: start;
   }
 
   .pie__enlaces {
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-end;
-    gap: var(--espacio-m);
+    justify-content: flex-start;
+    gap: var(--espacio-s) var(--espacio-m);
     margin: 0;
     padding: 0;
     list-style: none;
@@ -65,36 +65,36 @@
     transition: color 180ms ease;
   }
 
-  .pie__enlaces a:hover {
+  .pie__enlaces :where(a:hover) {
     color: var(--color-acento);
   }
 
   .pie__nota {
     grid-column: 1 / -1;
-    margin-top: var(--espacio-m);
+    margin-top: 0;
     padding-top: var(--espacio-m);
     color: var(--color-texto-suave);
     border-top: 1px solid var(--color-borde);
     text-align: center;
   }
 
-  @media (max-width: 700px) {
+  @include desde("md") {
     .pie__interior {
-      grid-template-columns: 1fr;
-      gap: var(--espacio-l);
+      grid-template-columns: 1.2fr 1fr;
+      gap: var(--espacio-xl);
     }
 
     .pie__interior nav {
-      justify-self: start;
+      justify-self: end;
     }
 
     .pie__enlaces {
-      justify-content: flex-start;
-      gap: var(--espacio-s) var(--espacio-m);
+      justify-content: flex-end;
+      gap: var(--espacio-m);
     }
 
     .pie__nota {
-      margin-top: 0;
+      margin-top: var(--espacio-m);
     }
   }
 

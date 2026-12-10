@@ -1,0 +1,11 @@
+@use "../abstracts" as *;
+
+@layer layout {
+  .pagina {
+    display: grid; /* activa la rejilla para el layout de la página */
+    grid-template-rows: auto 1fr auto; /* define tres filas: cabecera, contenido y pie */
+    min-block-size: 100dvh;
+
+    --altura-menu: calc(2.75rem + var(--espacio-2xs) + var(--espacio-2xs));/* guarda el espacio reservado para la barra movil */
+  }
+}

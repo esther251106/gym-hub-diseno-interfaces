@@ -61,3 +61,10 @@ Se utilizan 8 px para los controles, 12 px para las tarjetas y 999 px para eleme
 
 **Decisión y motivo:**
 He elegido trabajar en VS Code con Sass y CSS propio. Esta opción me permite desarrollar el sistema de diseño mientras se programa, centralizar los valores en tokens y mantener un mayor control sobre los componentes y la cascada. Se descarta utilizar Figma o Penpot porque se ha preferido trabajar directamente sobre el código. También se descartan Bootstrap y Tailwind para evitar depender de un framework y poder construir una interfaz propia.
+
+## 6. Decisiones por dispositivo (Fase 3)
+
+- **Menú y foco:** En móvil, el menú queda fijo abajo para que sus enlaces estén al alcance del pulgar. Desde `md` vuelve a la cabecera. Se conserva un único `<nav>` en el HTML, así que el orden del foco con Tab sigue el orden del documento: marca, enlaces del menú y contenido, aunque en móvil el menú aparezca abajo.
+- **Resumen de la rutina:** En móvil va antes del formulario para que se pueda consultar al empezar. Desde `lg` ocupa la columna derecha y permanece visible mientras se rellena el formulario.
+- **Rejilla de rutinas:** La lista de tarjetas no necesita breakpoints porque sus columnas se ajustan al espacio disponible con `auto-fill` y `minmax`, manteniendo un ancho mínimo legible.
+- **Alternativa descartada:** En móvil se descartó esconder los enlaces dentro de un menú desplegable. La barra inferior deja los destinos principales visibles sin un toque adicional.

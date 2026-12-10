@@ -56,3 +56,7 @@ docs/                  Ficha de caso, decisiones de diseño, registro de licenci
 ## Commits
 
 Un commit al final de cada sesión: `S01: tokens de color del caso 07`.
+
+## Comprobación  360 X 740
+
+No se detectó desplazamiento horizontal en las páginas revisadas.

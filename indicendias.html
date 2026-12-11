@@ -60,19 +60,19 @@
 
                     <div class="formulario-rutina__campos">
                         <div class="campo-rutina">
-                            <label id="tipo-incidencia" >Tipo de incidencia</label>
-                            <select name="nivel" id="nivel">
+                            <label for="tipo-incidencia">Tipo de incidencia</label>
+                            <select name="tipo-incidencia" id="tipo-incidencia" required>
                                 <option value="">Selecciona una incidencia</option>
-                                <option value="principiante">Estado de máquina</option>
-                                <option value="intermedio">Iluminación o acceso</option>
-                                <option value="avanzado">Reserva o pago</option>
-                                <option value="avanzado">Queja de convivencia</option>
+                                <option value="estado-maquina">Estado de máquina</option>
+                                <option value="iluminacion-acceso">Iluminación o acceso</option>
+                                <option value="reserva-pago">Reserva o pago</option>
+                                <option value="queja-convivencia">Queja de convivencia</option>
 
                             </select>
                         </div>
                         <div class="campo-rutina">
                             <label for="maquina-afectada">Máquina afectada</label>
-                            <input type="text" id="maquina-afectada" name="maquina-afectada" placeholder="Maquina afectada" required>
+                            <input type="text" id="maquina-afectada" name="maquina-afectada" placeholder="Máquina afectada" required>
                         </div>
                         <div class="campo-rutina">
                             <label for="fecha">Fecha</label>
@@ -81,15 +81,15 @@
                         <div class="campo-rutina">
                             <label for="descripcion">Descripción</label>
                                 <textarea id="descripcion" name="descripcion" rows="4"
-                                placeholder="Describe los objetivos de tu entrenamiento..."></textarea>
+                                placeholder="Describe lo ocurrido..."></textarea>
                         </div>
-                        <div class="correo">
+                        <div class="campo-rutina">
                             <label for="correo">Correo</label>
                             <input type="email" id="correo" name="correo" placeholder="yyy@zzz" required>
                         </div>
                         <div class="campo-rutina">
                             <label class="ejercicio-opcion" for="privacidad">
-                                <input type="checkbox" id="privacidad" name="ejercicios" value="privacidad" required>
+                                <input type="checkbox" id="privacidad" name="acepto-privacidad" value="si" required>
                                 <span>Privacidad</span>
                             </label>
                         </div>
@@ -97,14 +97,11 @@
 
                     </div>
                 </section>
+                <div class="formulario-rutina__acciones">
+                    <button class="boton boton--principal" type="submit">Enviar</button>
+                    <button class="boton boton--peligro" type="reset">Borrar formulario</button>
+                </div>
             </form>
-            <br>
-            <div class="formulario-rutina__acciones">
-                <button class="boton boton--principal" type="submit">Envíar</button>
-            </div>
-            <div class="formulario-rutina__acciones">
-                <button class="boton boton--peligro" type="reset">Borrar formulario</button>
-            </div>
 
             <p class="documento-legal__volver">
                 <a href="index.html">← Volver a rutinas</a>
@@ -133,6 +130,9 @@
                     </li>
                     <li>
                         <a href="normas.html">Normas de uso</a>
+                    </li>
+                    <li>
+                        <a href="indicendias.html">Incidencias</a>
                     </li>
                 </ul>
             </nav>

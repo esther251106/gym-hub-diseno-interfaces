@@ -13,3 +13,25 @@
     font-family: var(--fuente-mono);
   }
 }
+
+// Cada servicio de pago tiene su propio importe en el HTML.
+$servicios-pago: ("plan", "seguimiento");
+
+@layer components {
+  // Sin servicio adicional no hay aviso.
+  .crear-rutina__formulario:has(:where([name="servicio"][value="ninguno"]:checked)) .aviso {
+    display: none;
+  }
+
+  // Los importes se ocultan hasta saber qué servicio está seleccionado.
+  .crear-rutina__formulario .aviso__total {
+    display: none;
+  }
+
+  // Genera una regla CSS por cada servicio de la lista.
+  @each $servicio in $servicios-pago {
+    .crear-rutina__formulario:has(:where([name="servicio"][value="#{$servicio}"]:checked)) .aviso__total--#{$servicio} {
+      display: inline;
+    }
+  }
+}

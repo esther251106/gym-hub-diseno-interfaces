@@ -731,6 +731,20 @@
   }
 }
 @layer components {
+  .crear-rutina__formulario:has(:where([name=servicio][value=ninguno]:checked)) .aviso {
+    display: none;
+  }
+  .crear-rutina__formulario .aviso__total {
+    display: none;
+  }
+  .crear-rutina__formulario:has(:where([name=servicio][value=plan]:checked)) .aviso__total--plan {
+    display: inline;
+  }
+  .crear-rutina__formulario:has(:where([name=servicio][value=seguimiento]:checked)) .aviso__total--seguimiento {
+    display: inline;
+  }
+}
+@layer components {
   .mis-rutinas {
     padding-block: 4rem;
   }

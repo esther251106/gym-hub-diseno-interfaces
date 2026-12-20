@@ -112,10 +112,12 @@
         <div class="selector-ejercicios__grupos">
           <fieldset class="grupo-muscular">
             <legend>Piernas y glúteos</legend>
+
             <label class="ejercicio-opcion" for="sentadilla">
               <input type="checkbox" id="sentadilla" name="ejercicios" value="sentadilla">
               <span>Sentadilla</span>
             </label>
+
             <label class="ejercicio-opcion" for="peso-muerto">
               <input type="checkbox" id="peso-muerto" name="ejercicios" value="peso-muerto">
               <span>Peso muerto</span>
@@ -124,10 +126,12 @@
 
           <fieldset class="grupo-muscular">
             <legend>Pecho</legend>
+
             <label class="ejercicio-opcion" for="press-banca">
               <input type="checkbox" id="press-banca" name="ejercicios" value="press-banca">
               <span>Press de banca</span>
             </label>
+
             <label class="ejercicio-opcion" for="flexiones">
               <input type="checkbox" id="flexiones" name="ejercicios" value="flexiones">
               <span>Flexiones</span>
@@ -136,10 +140,12 @@
 
           <fieldset class="grupo-muscular">
             <legend>Espalda</legend>
+
             <label class="ejercicio-opcion" for="remo">
               <input type="checkbox" id="remo" name="ejercicios" value="remo">
               <span>Remo con mancuerna</span>
             </label>
+
             <label class="ejercicio-opcion" for="jalon">
               <input type="checkbox" id="jalon" name="ejercicios" value="jalon">
               <span>Jalón al pecho</span>
@@ -148,16 +154,68 @@
 
           <fieldset class="grupo-muscular">
             <legend>Hombros</legend>
+
             <label class="ejercicio-opcion" for="press-militar">
               <input type="checkbox" id="press-militar" name="ejercicios" value="press-militar">
               <span>Press militar</span>
             </label>
+
             <label class="ejercicio-opcion" for="elevaciones">
               <input type="checkbox" id="elevaciones" name="ejercicios" value="elevaciones">
               <span>Elevaciones laterales</span>
             </label>
           </fieldset>
         </div>
+      </section>
+
+      <section class="formulario-rutina__seccion">
+        <div class="formulario-rutina__titulo">
+          <span class="tarjeta-rutina__icono">03</span>
+          <div>
+            <h2>Servicio adicional</h2>
+            <p>Elige si quieres añadir un servicio a tu rutina.</p>
+          </div>
+        </div>
+
+        <fieldset class="invitados">
+          <legend>Elige un servicio adicional</legend>
+
+          <div class="invitados__opciones">
+
+            <label class="invitados__opcion">
+              <input class="invitados__control" type="radio"
+                name="servicio" id="servicio-ninguno" value="ninguno" checked>
+              <span>Ninguno</span>
+            </label>
+
+            <label class="invitados__opcion">
+              <input class="invitados__control" type="radio"
+                name="servicio" id="servicio-plan" value="plan">
+              <span>Plan de entrenamiento</span>
+            </label>
+
+            <label class="invitados__opcion">
+              <input class="invitados__control" type="radio"
+                name="servicio" id="servicio-seguimiento" value="seguimiento">
+              <span>Seguimiento personalizado</span>
+            </label>
+
+          </div>
+        </fieldset>
+
+        <section class="aviso" aria-labelledby="titulo-aviso-servicio">
+          <h3 id="titulo-aviso-servicio">Información del servicio</h3>
+
+          <p class="aviso__importe">
+            Importe:
+            <output class="aviso__total aviso__total--plan"
+              for="servicio-plan">5,00 €</output>
+            <output class="aviso__total aviso__total--seguimiento"
+              for="servicio-seguimiento">10,00 €</output>
+          </p>
+
+          <p>Importes ficticios para este proyecto académico.</p>
+        </section>
       </section>
 
       <div class="formulario-rutina__acciones">

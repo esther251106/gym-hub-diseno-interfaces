@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -35,113 +36,114 @@
     <!-- ===================================================== -->
     <section class="guia__seccion" aria-labelledby="color">
       <h2 id="color">Color</h2>
-      <p>Tokens semánticos: el nombre indica su función, no su tono. Los contrastes los verifica Sass al compilar; aquí se documentan.</p>
+      <p>Tokens semánticos: el nombre indica su función, no su tono. Los contrastes los verifica Sass al compilar; aquí
+        se documentan.</p>
 
       <div class="guia__desplazable" role="region" aria-label="Tabla de tokens de color" tabindex="0">
-      <table class="guia__tabla">
-        <thead>
-          <tr>
-            <th scope="col">Muestra</th>
-            <th scope="col">Token</th>
-            <th scope="col">Uso</th>
-            <th scope="col">Contraste claro</th>
-            <th scope="col">Contraste oscuro</th>
-          </tr>
-        </thead>
-<tbody>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-fondo)"></span></td>
-    <td><code>--color-fondo</code></td>
-    <td>Fondo principal de la aplicación</td>
-    <td>15,98:1 con texto</td>
-    <td>15,98:1 con texto</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-superficie)"></span></td>
-    <td><code>--color-superficie</code></td>
-    <td>Tarjetas y superficies de contenido</td>
-    <td>15,98:1 con texto</td>
-    <td>14,16:1 con texto</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-texto)"></span></td>
-    <td><code>--color-texto</code></td>
-    <td>Texto principal</td>
-    <td>15,98:1 sobre fondo</td>
-    <td>15,98:1 sobre fondo</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-texto-suave)"></span></td>
-    <td><code>--color-texto-suave</code></td>
-    <td>Texto secundario y aclaraciones</td>
-    <td>11,35:1 sobre fondo</td>
-    <td>8,51:1 sobre fondo</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-borde)"></span></td>
-    <td><code>--color-borde</code></td>
-    <td>Separadores y bordes decorativos</td>
-    <td>—</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-borde-control)"></span></td>
-    <td><code>--color-borde-control</code></td>
-    <td>Bordes de campos y controles</td>
-    <td>11,35:1</td>
-    <td>7,54:1</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-acento)"></span></td>
-    <td><code>--color-acento</code></td>
-    <td>Botones principales y selección</td>
-    <td>12,43:1</td>
-    <td>4,52:1</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-acento-hover)"></span></td>
-    <td><code>--color-acento-hover</code></td>
-    <td>Estado hover de botones y elementos interactivos</td>
-    <td>12,43:1</td>
-    <td>5,10:1</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-sobre-acento)"></span></td>
-    <td><code>--color-sobre-acento</code></td>
-    <td>Texto sobre botones de acento</td>
-    <td>12,43:1</td>
-    <td>5,10:1</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-acento-tenue)"></span></td>
-    <td><code>--color-acento-tenue</code></td>
-    <td>Fondos suaves para selecciones</td>
-    <td>12,43:1 con acento</td>
-    <td>5,07:1 con acento</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-exito)"></span></td>
-    <td><code>--color-exito</code></td>
-    <td>Mensajes y estados de éxito</td>
-    <td>5,21:1</td>
-    <td>9,94:1</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-exito-tenue)"></span></td>
-    <td><code>--color-exito-tenue</code></td>
-    <td>Fondo de mensajes de éxito</td>
-    <td>5,21:1 con éxito</td>
-    <td>9,94:1 con éxito</td>
-  </tr>
-  <tr>
-    <td><span class="muestra" style="--muestra: var(--color-foco)"></span></td>
-    <td><code>--color-foco</code></td>
-    <td>Indicador de foco del teclado</td>
-    <td>12,43:1</td>
-    <td>5,10:1</td>
-  </tr>
-</tbody>
-      </table>
+        <table class="guia__tabla">
+          <thead>
+            <tr>
+              <th scope="col">Muestra</th>
+              <th scope="col">Token</th>
+              <th scope="col">Uso</th>
+              <th scope="col">Contraste claro</th>
+              <th scope="col">Contraste oscuro</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-fondo)"></span></td>
+              <td><code>--color-fondo</code></td>
+              <td>Fondo principal de la aplicación</td>
+              <td>15,98:1 con texto</td>
+              <td>15,98:1 con texto</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-superficie)"></span></td>
+              <td><code>--color-superficie</code></td>
+              <td>Tarjetas y superficies de contenido</td>
+              <td>15,98:1 con texto</td>
+              <td>14,16:1 con texto</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-texto)"></span></td>
+              <td><code>--color-texto</code></td>
+              <td>Texto principal</td>
+              <td>15,98:1 sobre fondo</td>
+              <td>15,98:1 sobre fondo</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-texto-suave)"></span></td>
+              <td><code>--color-texto-suave</code></td>
+              <td>Texto secundario y aclaraciones</td>
+              <td>11,35:1 sobre fondo</td>
+              <td>8,51:1 sobre fondo</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-borde)"></span></td>
+              <td><code>--color-borde</code></td>
+              <td>Separadores y bordes decorativos</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-borde-control)"></span></td>
+              <td><code>--color-borde-control</code></td>
+              <td>Bordes de campos y controles</td>
+              <td>11,35:1</td>
+              <td>7,54:1</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-acento)"></span></td>
+              <td><code>--color-acento</code></td>
+              <td>Botones principales y selección</td>
+              <td>12,43:1</td>
+              <td>4,52:1</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-acento-hover)"></span></td>
+              <td><code>--color-acento-hover</code></td>
+              <td>Estado hover de botones y elementos interactivos</td>
+              <td>12,43:1</td>
+              <td>5,10:1</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-sobre-acento)"></span></td>
+              <td><code>--color-sobre-acento</code></td>
+              <td>Texto sobre botones de acento</td>
+              <td>12,43:1</td>
+              <td>5,10:1</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-acento-tenue)"></span></td>
+              <td><code>--color-acento-tenue</code></td>
+              <td>Fondos suaves para selecciones</td>
+              <td>12,43:1 con acento</td>
+              <td>5,07:1 con acento</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-exito)"></span></td>
+              <td><code>--color-exito</code></td>
+              <td>Mensajes y estados de éxito</td>
+              <td>5,21:1</td>
+              <td>9,94:1</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-exito-tenue)"></span></td>
+              <td><code>--color-exito-tenue</code></td>
+              <td>Fondo de mensajes de éxito</td>
+              <td>5,21:1 con éxito</td>
+              <td>9,94:1 con éxito</td>
+            </tr>
+            <tr>
+              <td><span class="muestra" style="--muestra: var(--color-foco)"></span></td>
+              <td><code>--color-foco</code></td>
+              <td>Indicador de foco del teclado</td>
+              <td>12,43:1</td>
+              <td>5,10:1</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -165,14 +167,22 @@
       <h2 id="espaciado">Espaciado</h2>
       <p>Múltiplos de 4 px. Ningún margen, relleno ni hueco usa un valor fuera de esta escala.</p>
 
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-3xs)"></span><code>--espacio-3xs</code> 4 px</div>
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-2xs)"></span><code>--espacio-2xs</code> 8 px</div>
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-xs)"></span><code>--espacio-xs</code> 12 px</div>
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-s)"></span><code>--espacio-s</code> 16 px</div>
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-m)"></span><code>--espacio-m</code> 24 px</div>
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-l)"></span><code>--espacio-l</code> 32 px</div>
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-xl)"></span><code>--espacio-xl</code> 48 px</div>
-      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-2xl)"></span><code>--espacio-2xl</code> 64 px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-3xs)"></span><code>--espacio-3xs</code>
+        4 px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-2xs)"></span><code>--espacio-2xs</code>
+        8 px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-xs)"></span><code>--espacio-xs</code> 12
+        px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-s)"></span><code>--espacio-s</code> 16
+        px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-m)"></span><code>--espacio-m</code> 24
+        px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-l)"></span><code>--espacio-l</code> 32
+        px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-xl)"></span><code>--espacio-xl</code> 48
+        px</div>
+      <div class="guia__fila"><span class="barra" style="--ancho: var(--espacio-2xl)"></span><code>--espacio-2xl</code>
+        64 px</div>
     </section>
 
     <!-- ===================================================== -->
@@ -180,7 +190,8 @@
       <h2 id="componentes">Componentes</h2>
 
       <h3>Botón</h3>
-      <p>Comprueba hover con el ratón y foco con la tecla Tab. En DevTools, el botón <code>:hov</code> fuerza cada estado.</p>
+      <p>Comprueba hover con el ratón y foco con la tecla Tab. En DevTools, el botón <code>:hov</code> fuerza cada
+        estado.</p>
       <div class="guia__fila">
         <button class="boton" type="button">Crear rutina</button>
         <button class="boton boton--secundario" type="button">Cancelar</button>
@@ -210,41 +221,43 @@
           <span class="turno__estado">Seleccionada · 4 ejercicios</span>
         </label>
       </fieldset>
-        <!-- TODO Fase 1: contador de invitados y aviso de pago -->
-        <!-- Contador de invitados -->
-        <fieldset class="invitados">
-          <legend class="invitados__titulo">Personas adicionales</legend>
+      <!-- TODO Fase 1: contador de invitados y aviso de pago -->
+      <!-- Contador de invitados -->
+      <fieldset class="invitados">
+        <legend class="invitados__titulo">Personas adicionales</legend>
 
-          <div class="invitados__opciones">
-            <label class="invitados__opcion">
-              <input class="invitados__control" type="radio" name="invitados" value="0" checked>
-              <span>0</span>
-            </label>
+        <div class="invitados__opciones">
+          <label class="invitados__opcion">
+            <input class="invitados__control" type="radio" name="invitados" value="0" checked>
+            <span>0</span>
+          </label>
 
-            <label class="invitados__opcion">
-              <input class="invitados__control" type="radio" name="invitados" value="1">
-              <span>1</span>
-            </label>
+          <label class="invitados__opcion">
+            <input class="invitados__control" type="radio" name="invitados" value="1">
+            <span>1</span>
+          </label>
 
-            <label class="invitados__opcion">
-              <input class="invitados__control" type="radio" name="invitados" value="2">
-              <span>2</span>
-            </label>
+          <label class="invitados__opcion">
+            <input class="invitados__control" type="radio" name="invitados" value="2">
+            <span>2</span>
+          </label>
 
-            <label class="invitados__opcion">
-              <input class="invitados__control" type="radio" name="invitados" value="3">
-              <span>3</span>
-            </label>
-          </div>
-        </fieldset>
+          <label class="invitados__opcion">
+            <input class="invitados__control" type="radio" name="invitados" value="3">
+            <span>3</span>
+          </label>
+        </div>
+      </fieldset>
 
-        <h3>Aviso de pago</h3>
-        <section class="aviso">
-          <h4 class="aviso__titulo">Información de pago</h4>
-          <p class="aviso__importe">9,99 €</p>
-          <p class="aviso__telefono">Teléfono: 600 123 456</p>
-          <p class="aviso__concepto">Concepto: CUOTA MENSUAL GYM HUB</p>
-        </section>
+      <h3>Aviso de pago</h3>
+      <section class="aviso">
+        <h4 class="aviso__titulo">Información de pago</h4>
+        <p class="aviso__importe">
+          Importe: <output class="aviso__total">9,99 €</output>
+        </p>
+        <p class="aviso__telefono">Teléfono: 600 123 456</p>
+        <p class="aviso__concepto">Concepto: CUOTA MENSUAL GYM HUB</p>
+      </section>
     </section>
   </main>
 
@@ -254,4 +267,5 @@
     <p><a href="incidencias.html">Incidencias</a></p>
   </footer>
 </body>
+
 </html>

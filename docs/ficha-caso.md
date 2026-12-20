@@ -18,3 +18,6 @@
 | Máximo de invitados por reserva | No aplica|
 | Tono base del color de acento | Rojo oscuro #610000|
 | Vivienda del usuario de ejemplo |No aplica (usuario registrado en la aplicación) |
+| Servicio adicional: plan de entrenamiento | 5,00 € |
+| Servicio adicional: seguimiento personalizado | 10,00 € |
+| Servicio adicional seleccionado por defecto | Ninguno |

@@ -1,0 +1,20 @@
+@layer components {
+  .progreso {
+    display: grid;
+    gap: var(--espacio-2xs);
+    min-inline-size: 12ch;
+  }
+
+  .progreso::before {
+    content: "";
+    block-size: var(--espacio-2xs);
+    border: 1px solid var(--color-borde-control);
+    border-radius: var(--radio-control);
+    background:
+      linear-gradient(
+        to right,
+        var(--color-acento) var(--progreso, 0%),
+        var(--color-superficie) var(--progreso, 0%)
+      );
+  }
+}

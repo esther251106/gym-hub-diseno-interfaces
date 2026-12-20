@@ -146,3 +146,21 @@ $radios: (
 $sombras: (
   "tarjeta": #{"0 1px 2px rgb(15 23 42 / 0.08), 0 4px 12px rgb(15 23 42 / 0.06)"},
 );
+
+// Colores de los tokens al imprimir: negro sobre blanco.
+$impresion: (
+  "texto": #000,
+  "texto-suave": #000,
+  "fondo": #fff,
+  "superficie": #fff,
+  "borde": #000,
+  "borde-control": #000,
+  "acento": #000,
+  "acento-hover": #000,
+  "sobre-acento": #000,
+  "acento-tenue": #fff,
+  "exito": #000,
+  "exito-tenue": #fff,
+  "foco": #000,
+  "error": #000,
+);

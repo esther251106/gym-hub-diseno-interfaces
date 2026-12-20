@@ -1,5 +1,5 @@
 @charset "UTF-8";
-@layer reset, tokens, base, layout, components, utilities;
+@layer reset, tokens, base, layout, components, impresion, utilities;
 @layer tokens {
   :root {
     --color-fondo: light-dark(#f5f1f2, #171719);
@@ -1173,6 +1173,59 @@
   .tema__opcion:has(:focus-visible) {
     outline: 3px solid var(--color-foco);
     outline-offset: 2px;
+  }
+}
+@page {
+  size: a4;
+  margin: 15mm;
+}
+@layer impresion {
+  @media print {
+    :root {
+      color-scheme: light;
+      --color-texto: #000;
+      --color-texto-suave: #000;
+      --color-fondo: #fff;
+      --color-superficie: #fff;
+      --color-borde: #000;
+      --color-borde-control: #000;
+      --color-acento: #000;
+      --color-acento-hover: #000;
+      --color-sobre-acento: #000;
+      --color-acento-tenue: #fff;
+      --color-exito: #000;
+      --color-exito-tenue: #fff;
+      --color-foco: #000;
+      --color-error: #000;
+    }
+    .pagina {
+      display: block;
+      min-block-size: auto;
+      padding-block-end: 0;
+    }
+    .salto,
+    .menu,
+    .tema,
+    .pie__enlaces,
+    .boton {
+      display: none;
+    }
+    .cabecera,
+    .pie {
+      background: none;
+    }
+    a {
+      color: inherit;
+    }
+    a:where([href]:not([href^="#"], [href^="mailto:"], .cabecera__marca))::after {
+      content: " (" attr(href) ")";
+      overflow-wrap: anywhere;
+    }
+    dl,
+    table,
+    .aviso {
+      break-inside: avoid;
+    }
   }
 }
 @layer utilities {

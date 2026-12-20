@@ -1,0 +1,60 @@
+@use "../abstracts" as *;
+
+// Tamaño y márgenes del papel.
+@page {
+  size: a4;
+  margin: 15mm;
+}
+
+@layer impresion {
+  @media print {
+    // El papel siempre usa los colores de impresión,
+    // aunque la página esté en tema oscuro.
+    :root {
+      color-scheme: light;
+
+      @each $nombre, $valor in $impresion {
+        --color-#{$nombre}: #{$valor};
+      }
+    }
+
+    // Quitamos la rejilla y el espacio reservado al menú móvil.
+    .pagina {
+      display: block;
+      min-block-size: auto;
+      padding-block-end: 0;
+    }
+
+    // Elementos que no se necesitan en papel.
+    .salto,
+    .menu,
+    .tema,
+    .pie__enlaces,
+    .boton {
+      display: none;
+    }
+
+    // Evitamos gastar tinta en fondos de cabecera y pie.
+    .cabecera,
+    .pie {
+      background: none;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    // Muestra la dirección de los enlaces relevantes en papel.
+    a:where([href]:not([href^="#"], [href^="mailto:"], .cabecera__marca))::after {
+      content: " (" attr(href) ")";
+      overflow-wrap: anywhere;
+    }
+
+    // Evita dividir estos bloques entre dos hojas.
+    dl,
+    table,
+    .aviso {
+      break-inside: avoid;
+    }
+  }
+}

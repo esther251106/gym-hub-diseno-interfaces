@@ -46,10 +46,6 @@
     }
   }
 
-  :focus-visible {
-    @include foco-visible;
-  }
-
   code {
     font-family: var(--fuente-mono);
     font-size: 0.9em;

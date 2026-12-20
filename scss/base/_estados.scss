@@ -1,0 +1,15 @@
+@use "../abstracts" as *;
+
+@layer base {
+  :focus-visible {
+    @include foco-visible;
+  }
+
+  :disabled {
+    cursor: not-allowed;
+  }
+
+  :user-invalid {
+    border-color: var(--color-error);
+  }
+}

@@ -40,7 +40,10 @@
     }
 
     &:disabled {
-      opacity: 0.5;
+      border-style: dashed;
+      border-color: var(--color-borde-control);
+      background-color: var(--color-superficie);
+      color: var(--color-texto-suave);
       cursor: not-allowed;
     }
 
@@ -80,11 +83,6 @@
 
     &:focus-visible {
       @include foco-visible;
-    }
-
-    &:disabled {
-      opacity: 0.5;
-      cursor: not-allowed;
     }
   }
 }

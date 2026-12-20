@@ -34,13 +34,14 @@
     </div>
   </header>
 
-
   <main id="contenido" class="contenedor crear-rutina">
     <header class="crear-rutina__cabecera">
       <div>
         <p class="mis-rutinas__etiqueta">PERSONALIZA TU ENTRENAMIENTO</p>
         <h1 class="crear-rutina__titulo">Crear rutina</h1>
-        <p class="mis-rutinas__descripcion">Diseña tu entrenamiento y organiza los ejercicios que quieres realizar.</p>
+        <p class="mis-rutinas__descripcion">
+          Diseña tu entrenamiento y organiza los ejercicios que quieres realizar.
+        </p>
       </div>
     </header>
 
@@ -66,9 +67,15 @@
         </div>
 
         <div class="formulario-rutina__campos">
-          <div class="campo-rutina">
+
+          <div class="campo-rutina campo">
             <label for="nombre-rutina">Nombre de la rutina</label>
-            <input type="text" id="nombre-rutina" name="nombre-rutina" placeholder="Ej. Piernas y glúteos" required>
+            <input type="text" id="nombre-rutina" name="nombre-rutina"
+              placeholder="Ej. Piernas y glúteos"
+              aria-describedby="error-nombre" required>
+            <p class="campo__error" id="error-nombre">
+              ⚠ Escribe un nombre para tu rutina.
+            </p>
           </div>
 
           <div class="campo-rutina">
@@ -77,15 +84,19 @@
               placeholder="Describe los objetivos de tu entrenamiento..."></textarea>
           </div>
 
-          <div class="campo-rutina">
+          <div class="campo-rutina campo">
             <label for="nivel">Nivel de entrenamiento</label>
-            <select id="nivel" name="nivel" required>
+            <select id="nivel" name="nivel" aria-describedby="error-nivel" required>
               <option value="">Selecciona un nivel</option>
               <option value="principiante">Principiante</option>
               <option value="intermedio">Intermedio</option>
               <option value="avanzado">Avanzado</option>
             </select>
+            <p class="campo__error" id="error-nivel">
+              ⚠ Selecciona un nivel de entrenamiento.
+            </p>
           </div>
+
         </div>
       </section>
 
@@ -156,7 +167,6 @@
     </form>
   </main>
 
-
   <footer class="pie">
     <div class="pie__interior contenedor">
 
@@ -177,9 +187,9 @@
           <li>
             <a href="normas.html">Normas de uso</a>
           </li>
-            <li>
-                <a href="incidencias.html">Incidencias</a>
-            </li>
+          <li>
+            <a href="incidencias.html">Incidencias</a>
+          </li>
         </ul>
       </nav>
 

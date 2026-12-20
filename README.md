@@ -140,3 +140,35 @@ los importes. Al elegir un servicio, el aviso aparecía sin importe.
 Las reglas estaban en la misma capa y tenían la misma especificidad
 (0,2,0), por lo que ganó la última: `display: none`. Al devolver el
 bucle después de esa regla, volvió a mostrarse el importe seleccionado.
+
+## Fase 4 · Conflicto de cascada n.º 3: impresión y tema oscuro
+
+Al seleccionar el tema oscuro y abrir la vista de impresión,
+se enfrentan estas reglas:
+
+| Selector | Especificidad | Capa | Declaración |
+| --- | --- | --- | --- |
+| `:where(:root:has([name="tema"][value="oscuro"]:checked))` | (0,0,0) | `tokens` | `color-scheme: dark` |
+| `:root` | (0,1,0) | `impresion` | `color-scheme: light` |
+
+Gana la regla de la capa `impresion` porque esta capa está declarada
+después de `tokens`. La prioridad de las capas se decide antes de
+comparar la especificidad.
+
+Además, la hoja de impresión redefine los tokens de color para usar
+negro sobre blanco. Así, el documento se imprime igual aunque esté
+seleccionado el tema oscuro.
+
+## Fase 4 · Propiedades en línea para el progreso
+
+En las tarjetas de Mis rutinas se utiliza `style="--progreso: 75%"`
+para pasar un dato que cambia entre rutinas. El aspecto de la barra
+se define en el componente Sass, no en el HTML.
+
+La guía también utiliza propiedades en línea para sus muestras de
+color. En ambos casos se pasa un valor mediante una propiedad
+personalizada.
+
+Escribir directamente `style="width: 75%; background: ..."` mezclaría
+el contenido con la presentación y haría más difícil mantener los
+estilos de forma uniforme.

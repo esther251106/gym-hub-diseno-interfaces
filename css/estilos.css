@@ -725,6 +725,7 @@
     padding: var(--espacio-s);
     border-radius: var(--radio-tarjeta);
     color: var(--color-texto);
+    display: grid;
   }
   .aviso__concepto {
     font-family: var(--fuente-mono);

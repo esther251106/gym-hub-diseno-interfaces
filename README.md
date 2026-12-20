@@ -71,3 +71,61 @@ Se midió el porcentaje del viewport ocupado por el rectángulo del elemento `<m
 | Formulario (`crear-rutina.html`) | 84,7 % | 82,6 % | 78,1 % |
 
 **Nota:** La barra de navegación inferior es fija y queda fuera del `<main>`. En móvil, `padding-block-end: var(--altura-menu)` reserva espacio para que la barra no tape el contenido. El porcentaje mide el rectángulo del `<main>` y no resta el área ocupada por la barra.
+
+## Fase 4 · Conflicto de cascada n.º 2
+
+### Especificidad de los selectores
+
+Para ocultar el aviso cuando no se elige ningún servicio, comparo
+estos dos selectores equivalentes:
+
+1. Sin `:where()`:
+
+   `.crear-rutina__formulario:has([name="servicio"][value="ninguno"]:checked) .aviso`
+
+   - `.crear-rutina__formulario`: (0,1,0)
+   - `[name="servicio"]`: (0,1,0)
+   - `[value="ninguno"]`: (0,1,0)
+   - `:checked`: (0,1,0)
+   - `.aviso`: (0,1,0)
+   - **Total: (0,5,0)**
+
+2. Con `:where()`:
+
+   `.crear-rutina__formulario:has(:where([name="servicio"][value="ninguno"]:checked)) .aviso`
+
+   - `.crear-rutina__formulario`: (0,1,0)
+   - El contenido de `:where()`: (0,0,0)
+   - `.aviso`: (0,1,0)
+   - **Total: (0,2,0)**
+
+Stylelint rechazaría el primer selector porque supera el máximo
+permitido de (0,2,0). Con `:where()`, la condición no añade
+especificidad y el selector cumple el límite.
+
+### Experimento con las capas
+
+Moví temporalmente la regla que oculta el aviso a la capa `layout`.
+Con la opción «Ninguno» seleccionada, se enfrentaban estas reglas:
+
+| Selector | Especificidad | Capa | Declaración |
+| --- | --- | --- | --- |
+| `.crear-rutina__formulario:has(:where([name="servicio"][value="ninguno"]:checked)) .aviso` | (0,2,0) | `layout` | `display: none` |
+| `.aviso` | (0,1,0) | `components` | `display: grid` |
+
+El aviso permaneció visible porque `components` tiene prioridad sobre
+`layout` en el orden de capas. La capa se tiene en cuenta antes que la
+especificidad.
+
+Después devolví la regla a `components`. Así, al estar ambas reglas
+en la misma capa, gana la más específica y el aviso se oculta cuando
+se selecciona «Ninguno».
+
+### Experimento con el orden
+
+Moví temporalmente el bucle `@each` antes de la regla que oculta todos
+los importes. Al elegir un servicio, el aviso aparecía sin importe.
+
+Las reglas estaban en la misma capa y tenían la misma especificidad
+(0,2,0), por lo que ganó la última: `display: none`. Al devolver el
+bucle después de esa regla, volvió a mostrarse el importe seleccionado.

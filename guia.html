@@ -22,11 +22,23 @@
     <p><strong>GYM HUB</strong> · Guía de estilo</p>
 
     <!-- Selector de tema sin JavaScript: lo lee :root:has() en tokens/_index.scss -->
-    <fieldset class="selector-tema">
-      <legend>Tema</legend>
-      <label><input type="radio" name="tema" value="sistema" checked> Sistema</label>
-      <label><input type="radio" name="tema" value="claro"> Claro</label>
-      <label><input type="radio" name="tema" value="oscuro"> Oscuro</label>
+    <fieldset class="tema">
+      <legend class="tema__titulo">Tema</legend>
+
+      <label class="tema__opcion">
+        <input type="radio" name="tema" value="sistema" checked>
+        <span>Sistema</span>
+      </label>
+
+      <label class="tema__opcion">
+        <input type="radio" name="tema" value="claro">
+        <span>Claro</span>
+      </label>
+
+      <label class="tema__opcion">
+        <input type="radio" name="tema" value="oscuro">
+        <span>Oscuro</span>
+      </label>
     </fieldset>
   </header>
 

@@ -669,18 +669,6 @@
     border-radius: var(--radio-control);
     background-color: var(--color-acento);
   }
-  .selector-tema {
-    display: flex;
-    gap: var(--espacio-s);
-    align-items: center;
-    border: 0;
-    padding: 0;
-  }
-  .selector-tema legend {
-    float: inline-start;
-    margin-inline-end: var(--espacio-2xs);
-    font-weight: 700;
-  }
 }
 @layer components {
   .invitados {
@@ -1143,6 +1131,48 @@
   }
   .campo:has(:where(:user-invalid)) .campo__error {
     display: block;
+  }
+}
+@layer components {
+  .tema {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espacio-2xs);
+    align-items: center;
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .tema__titulo {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+  .tema__opcion {
+    min-block-size: 2.75rem;
+    min-inline-size: 2.75rem;
+    display: inline-flex;
+    gap: var(--espacio-3xs);
+    align-items: center;
+    padding-inline: var(--espacio-2xs);
+    border: 1px solid var(--color-borde-control);
+    border-radius: var(--radio-control);
+    font-size: var(--paso-1);
+    cursor: pointer;
+  }
+  .tema__opcion:has(:checked) {
+    background-color: var(--color-acento);
+    color: var(--color-sobre-acento);
+  }
+  .tema__opcion:has(:focus-visible) {
+    outline: 3px solid var(--color-foco);
+    outline-offset: 2px;
   }
 }
 @layer utilities {

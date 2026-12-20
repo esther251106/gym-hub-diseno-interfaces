@@ -72,6 +72,17 @@ Se midió el porcentaje del viewport ocupado por el rectángulo del elemento `<m
 
 **Nota:** La barra de navegación inferior es fija y queda fuera del `<main>`. En móvil, `padding-block-end: var(--altura-menu)` reserva espacio para que la barra no tape el contenido. El porcentaje mide el rectángulo del `<main>` y no resta el área ocupada por la barra.
 
+### Fase 4 · Nueva medición tras añadir el selector de tema
+
+| Página | 390 × 844 |
+| --- | ---: |
+| Listado (`index.html`) | 77,6 % |
+| Formulario (`crear-rutina.html`) | 77,6 % |
+
+La medición corresponde a la parte del rectángulo de `<main>` que
+coincide con la ventana, al inicio de la página. No descuenta posibles
+zonas cubiertas por elementos fijos.
+
 ## Fase 4 · Conflicto de cascada n.º 2
 
 ### Especificidad de los selectores
